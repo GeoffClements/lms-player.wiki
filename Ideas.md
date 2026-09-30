@@ -1,4 +1,4 @@
-# Get `SlimBuffer` to run in it's own thread
+# Get `SlimBuffer` to run in its own thread
 
 This way, the buffer can periodically fill itself. This will prevent the "long reach-back" to the LMS server directly from the audio thread.
 
